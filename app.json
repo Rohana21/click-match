@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Click Match",
+    "slug": "click-match",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "icon": "./node_modules/expo/template-icon.png",
+    "splash": {
+      "image": "./node_modules/expo/samples/flower.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0C3B2E"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./node_modules/expo/template-icon.png",
+        "backgroundColor": "#0C3B2E"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
